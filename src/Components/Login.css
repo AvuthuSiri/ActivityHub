@@ -1,0 +1,163 @@
+/* Ensure HTML and body take full viewport and center content */
+html, body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
+}
+
+/* Form container */
+.form-container {
+    background-color: #fff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin: 0; /* ensure no extra margin */
+    box-sizing: border-box;
+}
+
+/* Form headings */
+.form-container h1,
+.form-container h2 {
+    margin-bottom: 25px;
+    color: #10B981; 
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Input groups */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #4B5563;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #10B981;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    outline: none;
+}
+
+/* Error and Success messages */
+.error-message {
+    color: #EF4444;
+    background-color: #FEE2E2;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.success-message {
+    color: #059669;
+    background-color: #D1FAE5;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: left;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #10B981; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.4);
+}
+
+button:hover {
+    background-color: #059669;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Links */
+p {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #6B7280;
+}
+
+.link {
+    color: #10B981; 
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.link:hover {
+    color: #059669;
+    text-decoration: underline;
+}
+
+/* Password hints */
+.password-hints {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #6B7280;
+}
+
+.password-hints li {
+    margin-bottom: 4px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.password-hints li::before {
+    content: '✖';
+    position: absolute;
+    left: 0;
+    color: #EF4444;
+    font-weight: bold;
+}
+
+.password-hints li.valid {
+    color: #10B981;
+}
+
+.password-hints li.valid::before {
+    content: '✓';
+    color: #10B981;
+}
